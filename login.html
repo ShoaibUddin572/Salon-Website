@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Eline Salon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        .products-banner {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            background: url('bg4.jpg') no-repeat center center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+        .banner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5); 
+            z-index: 1;
+        }
+        .banner-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 20px;
+        }
+        .banner-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            position: relative;
+        }
+        .banner-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #fff;
+        }
+        .banner-subtitle {
+            font-size: 1.1rem;
+            font-weight: 300;
+            line-height: 1.6;
+            opacity: 0.9;
+            margin-bottom: 0;
+        }
+        .send-btn {
+            background-color: #e5a5cf;
+            border: none;
+            padding: 10px 20px;
+            color: white;
+            font-weight: bold;
+        }
+        .send-btn:hover {
+            background-color: #d48fb8;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light sticky-top" style="background-color: #e5a5cf;">
+  <div class="container-fluid">
+    <img src="logo.png" alt="" width="100px" height="70px">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-5 mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Service.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        <li class="nav-item" id="signup">
+          <a class="nav-link" href="sign up.html">Signup</a>
+        </li>
+        <li class="nav-item" id="login">
+          <a class="nav-link" href="login.html">Login</a>
+        </li>
+        <li class="nav-item d-none" id="logout" >
+          <a class="nav-link" href="#" id="logoutbtn">Logout</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="products-banner">
+  <div class="banner-overlay"></div>
+  <div class="banner-content">
+    <h1 class="banner-title">Login</h1>
+    <p class="banner-subtitle">Explore our exclusive products designed to enhance your lifestyle!</p>
+  </div>
+</div>
+
+
+<div class="div1">
+<div class="container m-5">
+    <div class="row g-4">
+        <div class="col-lg-4 col-md-5">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone"></i></div>
+                    <div class="info-text">
+                        <h5>Call Us</h5>
+                        <p>+923232806257</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h5>Email Us</h5>
+                        <p>zohaib123@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <h5>Address</h5>
+                        <p>North Nazimabad Sector 4-F, Karachi</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="far fa-clock"></i></div>
+                    <div class="info-text">
+                        <h5>Time</h5>
+                        <p>7:30 am to 12:30 am</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-7 ms-5">
+          
+            <form id="loginForm">
+                <div class="">
+                    <div class="col-12">
+                      
+                        <input id="loginEmail" type="email" class="form-control" placeholder="Email Address" required>
+                    </div>
+                    <br>
+                    <div class="col-12">
+                      
+                        <input id="loginPassword" type="password" class="form-control" placeholder="Password" required>
+                    </div>
+                    <br>
+                    <div class="col-12 text-end">
+                        <button type="submit" class="send-btn">Login</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+</div>
+
+<footer class="salon-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Eline Salon</h3>
+        <p>Your trusted destination for luxury hair, beauty, and wellness treatments in the heart of the city.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul class="link-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Service.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+             <li><a href="product.html">Product</a></li>
+            <li><a href="sign up.html">Sign Up</a></li>
+             <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Our Services</h4>
+        <ul class="link-list">
+          <li><a href="#">Hair Styling</a></li>
+          <li><a href="#">Facials & Skin Care</a></li>
+          <li><a href="#">Waxing & Threading</a></li>
+          <li><a href="#">Manicure & Pedicure</a></li>
+          <li><a href="#">Bridal Packages</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> Beauty Lane, City Center</li>
+          <li><i class="fas fa-phone"></i> +92 0343 636834</li>
+          <li><i class="fas fa-envelope"></i> info@elinesalon.com</li>
+          <li><i class="fas fa-clock"></i> Mon–Sat: 10 AM – 8 PM</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="salon-sub-footer">
+  <div class="container">
+    <p>&copy; 2025 Eline Salon. All Rights Reserved.</p>
+  </div>
+</div>
+
+
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<script src="app.js"></script>
+</body>
+</html>
